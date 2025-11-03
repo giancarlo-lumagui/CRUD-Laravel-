@@ -1,0 +1,30 @@
+h3 {
+    font-size: 25px;
+    color: rgb(228, 228, 228);
+}
+
+main,
+button {
+    background: linear-gradient(to right, #6dd5ed, #2193b0);
+}
+
+.container {
+    width: 100% !important;
+}
+
+form {
+    width: 40%;
+}
+
+form,
+input {
+    background: linear-gradient(135deg, rgba(189, 198, 201, 0.6), rgba(224, 255, 255, 0.6)) !important;
+    backdrop-filter: blur(8px);
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.reg-section {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
